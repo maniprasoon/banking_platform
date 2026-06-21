@@ -1,0 +1,64 @@
+# Environment files
+.env
+.env.*
+.env.local
+.envrc
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing / coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+.eggs/
+
+# Databases
+*.sqlite3
+*.db
+
+# Logs
+*.log
+
+# Secrets and keys
+*.pem
+*.key
+*.crt
+secrets.json
+credentials
+.aws/
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Node
+node_modules/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+.ropeproject/
+
+# OS files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+.Python
+instance/
+webassets-cache/
+
